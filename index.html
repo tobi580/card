@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Project</title>
+    <style>
+        body{ margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: linear-gradient( to top, lightgray,white) fixed ;
+    background-repeat:no-repeat;
+    
+}
+.content{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    color: black;
+}
+button{
+        border-radius: 2rem;
+        cursor: grabbing;
+    }
+.header{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 20%;
+    position:relative;
+}
+.header ul{
+    border: 2px dashed burlywood;
+    background-color: whitesmoke;
+    border-radius: 25%;
+    display: flex;
+
+    align-items: center;
+    gap: 9px;
+        padding-top:15px; padding-bottom: 15px;
+}
+.header li{
+    list-style: none;
+    font-size: 3vw;
+    margin: 9px;
+
+}
+.header li:hover,.header li:active{
+    color: burlywood;
+    cursor: pointer;
+}
+.cart{
+    border-radius: 14vw 5vw;
+    font-size: 2.7vw;
+    cursor:pointer;
+    position: absolute;
+    top: 10px;
+    left:90vw
+}
+.main{
+    display: flex;
+    width: 94%;
+    height: 90%;
+}
+.center{
+    overflow: auto;
+    scroll-behavior: smooth;
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 0 9px;
+    width: 59%;
+    height: 99vh;
+    gap: 9px;
+}
+.work1{
+    flex-wrap: wrap;
+    flex-grow: 2;
+    background:radial-gradient(rgb(255, 188, 62),burlywood, orange) ;
+    border-radius: 2rem;
+}
+.up{
+    width: 100%;
+    flex: 2;
+    display: flex;
+   margin: 9px;
+    position:relative;
+}
+.sweet {
+    word-break: break-all;
+    display: flex;
+     font-size: 10vw;
+     flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+.button1{
+    position:absolute;
+    left: 40%;
+    top: 60%;
+    transform: translate(-50%, -50%);
+    }
+    .button1 button{
+        font-size: 2vw;
+        border-radius: 25% 50%;
+        background-color: chocolate;
+    }
+    .button1 button :hover{
+        border: 5px brown dotted;
+
+    }
+    .button1 h2{
+        margin: 0;
+        font-size: 5vw;
+    }
+.down{
+width: 100%;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.down p{
+display: flex;
+justify-content: center;
+align-items: center;
+ margin: 3vw;
+    font: 1.5vw bolder;
+}
+.down h3{
+display: flex;
+justify-content: center;
+align-items: center;
+margin: 3vw;
+font-size: 2vw;
+}
+.down ul{
+display: flex;
+justify-content: center;
+align-items: center;
+margin: 3vw;
+}
+.down ul{
+    display: flex;
+}
+.down li{
+        padding: 9px;
+        list-style-type: square;
+}
+.down li::marker{
+    font-size: 2rem;
+    
+}
+.item{
+    display: flex;
+    padding-top: 3vw;
+    padding-bottom: 6vw;
+   flex-grow: 1;
+   font-size: 3vw;
+    gap: 9px;
+    background:linear-gradient(to bottom right,burlywood,bisque );
+    flex-wrap: nowrap;
+        border-radius: 2rem;
+}
+.item p{
+    white-space: normal;
+    font-size: 4vw;
+}
+.line1{
+    display: flex;
+}
+.line1 li{
+    list-style-type: none;
+    padding: 9px;
+}
+.line2{
+    display: flex;
+}
+.line2 li{
+    list-style-type: none;
+    padding: 9px;
+    border-top: 2px dotted gray;
+}
+.item button{
+    font-size: 2vw;
+}
+.sidebar{
+   display: flex;
+    flex-direction: column;
+    width: 40%;
+    height: 99vh;
+    flex: 50%;
+    gap: 9px;
+    padding: 0 9px;
+}
+.work3{
+    display: flex;
+    position:relative;
+    height: 43vh;
+    gap: 9px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    flex-grow: 1;
+    background:linear-gradient( to bottom,lightblue,lightcyan) ;
+        border-radius: 2rem;
+}
+.school p{
+    margin: 0;
+    font-size: 2vw;
+}
+.school h3{
+    font-size: 6vw;
+    font-weight: bolder;
+    margin:0;
+    margin-top: 0.5vw;
+}
+.work3 button{
+       background-color:forestgreen;
+    color:lightsalmon ;
+    font-size: 4vw;
+    margin-bottom: 1vw;
+}
+.wood{
+    text-align:start;
+    border-radius: 50%;
+}
+span{
+    position: absolute;
+    top: 40%;
+    left: 8%;
+    font-size: 14px;
+    font-weight: bolder;
+        transform: skewy(-45deg);
+}
+.work4{
+    display: flex;
+    height: 56vh;
+    position: relative;
+    flex-direction: column;
+        border-radius: 2rem;
+        justify-content: flex-start;
+    flex-grow: 2;
+    background:linear-gradient(to top, lightsalmon, pink);
+}
+.work4 h3{
+    margin: 0;
+    margin-top: 1vw;
+    font-size: 6vw;
+    display: flex;
+     justify-content: center;
+ align-items: center;
+}
+.work4 p{
+ display: flex;
+ font-size: 2vw;
+ justify-content: center;
+ align-items: center;
+ margin-top: 11vw;
+}
+.work4 button{
+    font-size: 6vw;
+    background-color:forestgreen;
+    color:lightsalmon ;
+      position: absolute;
+  top: 30%;
+  left:70%;
+}
+@media only screen and (max-width: 450px){
+    body{
+        overflow: auto;
+        scroll-behavior: smooth;
+    }
+    .main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .center{
+    overflow: visible;
+    scroll-behavior: smooth;
+    }
+    .sidebar{
+        margin: 10px;
+        width: 60%;
+        height: 45vh;
+    }
+    .item{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .work4{
+        display: flex;
+        justify-content: space-between;
+        padding: 4vw;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div class="header">
+            <ul>
+                <li>Life&News</li>
+                <li>About</li>
+                <li>Store</li>
+                <li>Recipes</li>
+            </ul>
+            <button class="cart">Cart</button>
+        </div>
+        <div class="main">
+            <div class="center">
+                <div class="work1">
+                     <div class="up">
+                    <div class="sweet">SWEEEEEEET!!</div>
+                    <div class="button1">
+                    <button>From<h2>$12</h2></button>
+                    </div>
+                    </div>
+                    <div class="down">
+                        <p>Freshly crafted treats,made just for you</p>
+                        <h3><strong>(4.8 since 1985)</strong></h3>
+                        <ul>
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                        </ul>
+
+                    </div>
+                </div>
+                    <div class="item">
+                    <p><strong>Top-5 Picks</strong> </p>
+                    <div class="work2"><ul class="line1">
+                        <li>pizza</li>
+                        <li>Taste Nice</li>
+                        <li>$5.99 each</li>
+                        <li><button>+</button></li>
+                    </ul>
+                    <ul class="line2">
+                        <li> Burgar</li>
+                        <li>Great Taste</li>
+                        <li>7.45 each</li>
+                        <li><button>+</button></li>
+                    </ul></div>
+                </div>
+            </div>
+            <div class="sidebar">
+                <div class="work3">
+                    <div class="school">
+                        <h3>SCHOOL</h3>
+                    <p>Learn to bake deliciously</p>
+                    </div>
+                    <span>Join Now</span>
+                    <div class="button">
+                        <button class="explore">Explore</button>
+                        <button class="wood">.</button>
+                    </div>
+                </div>
+                <div class="work4">
+                    <h3>EVERYDAY</h3>
+                    <button class="10">$10</button>
+                    <p>Freshly baked delivered daily right to your door!</p>
+                </div>
+            </div>
+        </div>
+    </div> 
+
+</body>
+</html>
